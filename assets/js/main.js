@@ -1,16 +1,4 @@
 document.addEventListener('DOMContentLoaded', function () {
-    // Fix missing PNG/JPG images -> use SVG versions
-    document.querySelectorAll('img').forEach(function (img) {
-        var s = img.getAttribute('src') || '';
-        if (s.indexOf('logo.png') !== -1) {
-            img.src = s.replace('logo.png', 'logo.svg');
-        } else if (s.indexOf('banner1.png') !== -1 || s.indexOf('banner1.jpg') !== -1) {
-            img.src = s.replace(/banner1\.(png|jpg)/, 'banner.svg');
-        } else if (s.indexOf('meeting.jpg') !== -1) {
-            img.src = s.replace('meeting.jpg', 'banner.svg');
-        }
-    });
-
     // Mobile menu toggle
     const mobileToggle = document.getElementById('mobileToggle');
     const navMenu = document.getElementById('navMenu');

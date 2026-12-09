@@ -463,7 +463,7 @@ img {
 }
 
 .notice-list li::before {
-    content: "\25B8";
+    content: "▸";
     color: var(--primary);
     font-weight: bold;
     flex-shrink: 0;
@@ -618,7 +618,7 @@ img {
 }
 
 .service-card ul li::before {
-    content: "\25CF";
+    content: "●";
     font-size: 7px;
     color: var(--primary);
 }
